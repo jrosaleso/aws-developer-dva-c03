@@ -1,0 +1,369 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AWS Developer Associate DVA-C03 | Guía offline</title><style>
+:root{--bg:#f4f7fb;--paper:#fff;--ink:#182438;--muted:#5f7089;--line:#dae3ed;--teal:#007e83;--tealbg:#e6f6f4;--blue:#235a92;--navy:#13273f;--gold:#eeb85d;--red:#ad4c37;--surface:#eef3f8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 system-ui,-apple-system,Segoe UI,Arial,sans-serif}a{color:#096c94}a:hover{text-decoration:none}button,input{font:inherit}.masthead{background:linear-gradient(120deg,#152b47,#0d5660);color:#fff;padding:42px max(28px,calc((100vw - 1160px)/2)) 44px}.eyebrow{color:#aae9e3;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:800}.masthead h1{font-size:clamp(27px,4vw,42px);line-height:1.13;max-width:780px;margin:11px 0}.masthead p{max-width:800px;color:#e3f2f5;margin:0}.badge-bar{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.badge{display:inline-flex;border:1px solid #739aa6;background:#ffffff0d;border-radius:99px;padding:4px 11px;font-size:12px;color:#e2faf7}.shell{display:grid;grid-template-columns:235px minmax(0,1fr);gap:25px;max-width:1210px;padding:24px 20px 80px;margin:auto}.sidebar{position:sticky;top:12px;align-self:start;max-height:calc(100vh - 24px);overflow:auto;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:0 4px 28px #12283d10}.sidebar strong{font-size:13px;color:var(--navy)}.sidebar a{display:block;padding:6px 9px;border-radius:7px;color:#455570;font-size:13px;text-decoration:none}.sidebar a:hover{background:var(--surface);color:var(--navy)}.mobile-index{display:none}main{min-width:0}.section{background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:24px 27px;margin-bottom:22px;box-shadow:0 4px 26px #17344b09;scroll-margin-top:16px}.section h2{font-size:23px;margin:0 0 6px;line-height:1.25;color:var(--navy)}.section>p.subtitle{color:var(--muted);margin:0 0 18px}.callout{background:var(--tealbg);border-left:4px solid var(--teal);padding:12px 15px;border-radius:7px;margin:13px 0}.warn{background:#fff8e9;border-color:var(--gold)}.meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:12px;font-size:12px;color:var(--muted);font-weight:650}.pill{background:#eaf1fa;color:#225b91;border-radius:100px;padding:2px 10px}.lesson-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.mini{background:#f8fafc;border:1px solid var(--line);padding:14px;border-radius:10px}.mini h3{font-size:15px;line-height:1.3;margin:0 0 7px;color:#16435f}.mini p{margin:0}pre{background:#172538;color:#e8f5f6;white-space:pre-wrap;overflow-wrap:anywhere;padding:14px 16px;border-radius:10px;overflow-x:auto;font-size:12.5px;line-height:1.55}code{background:#eaf0f4;border-radius:4px;padding:1px 4px;font:0.92em Consolas,Menlo,monospace;overflow-wrap:anywhere}pre code{background:transparent;padding:0;color:inherit}h3{line-height:1.3}table{border-collapse:collapse;width:100%;font-size:13.5px}th,td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}th{background:#eaf2f5;color:#1d4863}ul{padding-left:20px}.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0}.btn{border:0;border-radius:9px;background:#087d80;color:white;padding:10px 14px;cursor:pointer;font-weight:650}.btn:hover{background:#066266}.btn.secondary{background:#edf3f8;color:var(--navy);border:1px solid #d5e1ec}.btn.danger{color:var(--red)}input.search{border:1px solid var(--line);border-radius:9px;padding:10px 12px;background:#fff;min-width:240px;flex:1}.q-card{border:1px solid #d7e3ed;border-radius:11px;padding:17px;margin:13px 0;background:#fcfdff}.q-card h3{font-size:15px;margin:0 0 11px}.q-options{display:grid;gap:7px}.q-options label{display:flex;align-items:flex-start;gap:8px;padding:9px 10px;border:1px solid var(--line);border-radius:7px;cursor:pointer;font-size:13.5px;line-height:1.4}.q-options label:hover{background:#f4f8fb}.q-options input{accent-color:var(--teal);margin-top:2px}.q-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:11px}.result{margin-top:12px;padding:12px;border-radius:8px;display:none}.result.ok{display:block;background:#e9f7f1;color:#145b42}.result.bad{display:block;background:#fff2ee;color:#7e3226}.result.neutral{display:block;background:#eaf2fc;color:#244d78}.statrow{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:13px 0}.stat{border:1px solid var(--line);border-radius:9px;padding:13px;background:#f8fafc}.stat strong{font-size:23px;display:block;color:var(--navy)}.stat span{font-size:12px;color:var(--muted)}.footer{font-size:12px;color:var(--muted);margin:26px 0}.hidden{display:none!important}.toc-toggle{background:var(--surface);padding:10px;border-radius:9px}.small{font-size:12px;color:var(--muted)}@media(max-width:850px){.shell{grid-template-columns:1fr;padding:15px}.sidebar{display:none}.mobile-index{display:block;margin-bottom:15px}.section{padding:19px}.lesson-grid{grid-template-columns:1fr}.statrow{grid-template-columns:1fr 1fr}.masthead{padding:30px 20px}}@media print{body{background:#fff;font:10pt/1.4 Arial,sans-serif}.masthead{background:#fff;color:#000;padding:15px 0;border-bottom:2px solid #777}.masthead p,.eyebrow{color:#333}.badge{color:#333;border-color:#aaa}.shell{display:block;padding:0}.sidebar,.mobile-index,.toolbar,.q-actions,.btn,.screen-only{display:none!important}.section{box-shadow:none;border:0;border-radius:0;padding:10px 0;border-bottom:1px solid #aaa;break-inside:auto}.section h2{font-size:17pt}.lesson-grid{display:block}.mini{border:0;border-left:2px solid #aaa;margin:7px 0;break-inside:avoid}.result{display:none!important}pre{color:#000;background:#f2f2f2}a{color:#000;text-decoration:none}a::after{content:" (" attr(href) ")";font-size:8pt} .q-card{break-inside:avoid}}
+</style></head><body>
+<header class="masthead"><div class="eyebrow">Guía personal · sin conexión · edición 4 diciembre 2026</div><h1>AWS Certified Developer – Associate DVA-C03</h1><p>Clases, ejemplos en TypeScript, plan de seis semanas y preguntas de práctica en un solo archivo HTML. Diseñado para un desarrollador Backend Senior que ya conoce AWS serverless.</p><div class="badge-bar"><span class="badge">Disponible sin internet</span><span class="badge">Sin cuenta ChatGPT</span><span class="badge">12 sesiones recopiladas</span><span class="badge">15 preguntas autocorregibles</span><span class="badge">Imprimible</span></div></header>
+<div class="shell"><nav class="sidebar"><strong>CONTENIDO</strong><a href="#inicio">Cómo usar esta guía</a><a href="#plan">Plan de seis semanas</a>
+<a href="#sesion-1">23 NOV · Versiones, aliases y despliegues Canary</a>
+<a href="#sesion-2">24 NOV · Concurrencia, throttling y cold starts</a>
+<a href="#sesion-3">25 NOV · SQS MaximumConcurrency y RDS Proxy</a>
+<a href="#sesion-4">26 NOV · DynamoDB: capacidad, particiones, índices</a>
+<a href="#sesion-5">27 NOV · DynamoDB: Streams, DAX y transacciones</a>
+<a href="#sesion-6">28 NOV · Mini-simulacro de arquitectura serverless</a>
+<a href="#sesion-7">29 NOV · Repaso: despliegues, concurrencia e idempotencia</a>
+<a href="#sesion-8">30 NOV · IAM, Trust Policies y STS AssumeRole</a>
+<a href="#sesion-9">01 DIC · KMS: cifrado de sobre y Key Policies</a>
+<a href="#sesion-10">02 DIC · Secrets Manager vs Parameter Store + caché</a>
+<a href="#sesion-11">03 DIC · Cognito, JWT y acceso a S3</a>
+<a href="#sesion-12">04 DIC · API Gateway, Lambda y URLs prefirmadas</a>
+<a href="#quiz">Simulacro interactivo</a><a href="#fuentes">Documentación oficial</a></nav><main>
+<details class="mobile-index"><summary class="toc-toggle"><strong>Mostrar índice del documento</strong></summary><div style="padding:10px"><a href="#inicio">Cómo usar</a> · <a href="#plan">Plan</a> · <a href="#quiz">Preguntas</a> · <a href="#fuentes">Fuentes</a></div></details>
+<section class="section" id="inicio"><h2>Cómo estudiar con esta guía</h2><p class="subtitle">Una metodología directa: contenido breve, ejemplo y pregunta de examen.</p><div class="statrow"><div class="stat"><strong>3 / 3</strong><span>Respuestas correctas confirmadas en el chat (antes de estas clases)</span></div><div class="stat"><strong>12</strong><span>Sesiones presentadas del 23 nov al 4 dic</span></div><div class="stat"><strong>0</strong><span>Preguntas respondidas en este HTML al abrirlo por primera vez</span></div></div><div class="callout"><b>Importante:</b> las 3 respuestas iniciales verificadas fueron sobre idempotencia de SQS, errores parciales de lotes y permisos KMS. El resto de las sesiones se presentó como material, pero no se marcará como aprendido sin respuestas reales. El puntaje del quiz HTML se lleva aparte.</div><ol><li>Estudia una o dos microclases (10–20 min).</li><li>Resuelve preguntas al final: selecciona alternativa y pulsa <b>Corregir</b>.</li><li>Revisa los errores; vuelve a leer solo ese tema.</li><li>Usa <b>Imprimir / Guardar PDF</b> cuando quieras un respaldo en papel o archivo.</li></ol><p><b>Privacidad:</b> el HTML no se conecta a ChatGPT ni envía tus respuestas a servidores. Puede conservar respuestas localmente en el navegador si lo permite; no confíes en ello como única copia cuando usas un equipo compartido.</p></section>
+<section class="section" id="plan"><h2>Calendario de seis semanas</h2><p class="subtitle">Inicio: lunes 23 de noviembre de 2026 · cierre orientativo: domingo 3 de enero de 2027.</p><p><b>Lunes a viernes:</b> 09:00–10:00 (Chile). <b>Sábados y domingos:</b> 12:00–13:00. La planificación no acredita asistencia ni aprendizaje por sí sola.</p><table><thead><tr><th>Semana</th><th>Fechas</th><th>Enfoque</th></tr></thead><tbody>
+<tr><td><b>1</b></td><td>23–29 nov</td><td>Serverless: Lambda, SQS, DynamoDB, SAM y desplegar con seguridad</td></tr>
+<tr><td><b>2</b></td><td>30 nov–6 dic</td><td>Seguridad: IAM, STS, KMS, Secrets Manager, Cognito, API Gateway</td></tr>
+<tr><td><b>3</b></td><td>7–13 dic</td><td>Infraestructura y despliegues: CloudFormation, SAM, CodeDeploy, CI/CD y contenedores</td></tr>
+<tr><td><b>4</b></td><td>14–20 dic</td><td>Monitoreo y troubleshooting: CloudWatch, X-Ray, pruebas y optimización</td></tr>
+<tr><td><b>5</b></td><td>21–27 dic</td><td>Novedades DVA-C03: seguridad y desarrollo asistido por IA, Bedrock y Amazon Q</td></tr>
+<tr><td><b>6</b></td><td>28 dic–3 ene</td><td>Práctica mixta, simulacros independientes y brechas pendientes</td></tr>
+</tbody></table><div class="callout warn">Al completar estas semanas, conviene resolver simulacros externos e independientes antes de pagar el examen. La guía contiene ejercicios originales de práctica; no son preguntas oficiales de AWS.</div></section>
+<section class="section lesson" id="sesion-1" data-text="versiones, aliases y despliegues canary publicar código sin afectar a todos los clientes. despliegues">
+<div class="meta"><span class="pill">Sesión 1</span><span>Lunes · Semana 1</span><span>23 NOV</span><span class="pill">Despliegues</span><span>15 min lectura</span></div>
+<h2>Versiones, aliases y despliegues Canary</h2><p class="subtitle">Objetivo: Publicar código sin afectar a todos los clientes.</p><div class="lesson-grid">
+<div class="mini"><h3>Tres conceptos</h3><p><b>Versión:</b> snapshot publicado e inmutable del código/configuración versionable de Lambda.<br><b>Alias:</b> nombre estable (por ejemplo <code>prod</code>) que apunta a una versión y puede repartir tráfico entre dos versiones.<br><b>CodeDeploy:</b> despliega gradualmente y puede revertir cuando una alarma configurada se activa.</p></div>
+<div class="mini"><h3>Estrategias</h3><p><b>All at once</b> cambia todo el tráfico de una vez. <b>Canary</b> envía una proporción inicial (p. ej. 10 %) y luego completa el cambio tras un periodo de observación. <b>Linear</b> mueve tráfico por incrementos sucesivos. Ninguna estrategia sustituye pruebas y alarmas bien diseñadas.</p></div>
+<div class="mini"><h3>SAM y rollback</h3><p><code>AutoPublishAlias</code> publica/gestiona versión y alias. <code>DeploymentPreference</code> configura la estrategia; <code>Alarms</code> permite reaccionar a métricas de CloudWatch. Canary10Percent10Minutes significa 10 % a la nueva versión al inicio y 100 % tras diez minutos si el despliegue continúa satisfactoriamente.</p></div>
+</div>
+<h3>Ejemplo práctico</h3><pre><code>Resources:
+  PaymentsFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      Runtime: nodejs22.x
+      Handler: src/handler.main
+      AutoPublishAlias: prod
+      DeploymentPreference:
+        Type: Canary10Percent10Minutes
+        Alarms:
+          - !Ref PaymentsErrorAlarm</code></pre>
+<div class="callout warn"><b>Trampa frecuente:</b> Reserved Concurrency no distribuye tráfico entre versiones: limita ejecuciones simultáneas.</div></section>
+<section class="section lesson" id="sesion-2" data-text="concurrencia, throttling y cold starts elegir el control correcto según el problema real. lambda">
+<div class="meta"><span class="pill">Sesión 2</span><span>Martes · Semana 1</span><span>24 NOV</span><span class="pill">Lambda</span><span>15 min lectura</span></div>
+<h2>Concurrencia, throttling y cold starts</h2><p class="subtitle">Objetivo: Elegir el control correcto según el problema real.</p><div class="lesson-grid">
+<div class="mini"><h3>Capacidad aproximada</h3><p><b>Concurrencia ≈ solicitudes por segundo × duración en segundos.</b> Si recibes 200 RPS y una invocación dura 0,5 s, necesitas aproximadamente 100 invocaciones simultáneas en régimen estable.</p></div>
+<div class="mini"><h3>Reserved vs Provisioned</h3><p><b>Reserved Concurrency:</b> asigna capacidad de concurrencia a una función, y a la vez fija su máximo. Puede servir para proteger una BD frente a demasiados accesos; no evita cold starts.<br><b>Provisioned Concurrency:</b> mantiene entornos inicializados en versiones/aliases, reduciendo latencia de arranque; tiene costo adicional y no sirve por sí sola para limitar todas las invocaciones.</p></div>
+<div class="mini"><h3>Throttling</h3><p>En invocaciones síncronas, el cliente puede recibir error de throttling. Con SQS, el origen y la integración regulan reintentos. Con invocación asíncrona, Lambda dispone de política de reintentos y destinos según configuración.</p></div>
+</div>
+<h3>Ejemplo de referencia</h3><pre><code>200 solicitudes/s × 0,5 s ≈ 100 invocaciones simultáneas</code></pre>
+<div class="callout warn"><b>Trampa frecuente:</b> Más memoria puede reducir duración, pero no establece un límite de concurrencia.</div></section>
+<section class="section lesson" id="sesion-3" data-text="sqs maximumconcurrency y rds proxy evitar que una cola monopolice lambda y que rds agote conexiones. sqs / rds">
+<div class="meta"><span class="pill">Sesión 3</span><span>Miércoles · Semana 1</span><span>25 NOV</span><span class="pill">SQS / RDS</span><span>12 min lectura</span></div>
+<h2>SQS MaximumConcurrency y RDS Proxy</h2><p class="subtitle">Objetivo: Evitar que una cola monopolice Lambda y que RDS agote conexiones.</p><div class="lesson-grid">
+<div class="mini"><h3>MaximumConcurrency</h3><p>Se configura en el <b>Event Source Mapping</b> de SQS y limita cuántas invocaciones simultáneas puede generar <i>ese origen</i>. No es lo mismo que <code>BatchSize</code>, que controla cuántos mensajes contiene un lote.</p></div>
+<div class="mini"><h3>Reserved combinada</h3><p>Si varias colas llaman a una misma Lambda, su <code>ReservedConcurrency</code> debe dimensionarse respecto de la suma de los límites de concurrencia de los orígenes; si no, podrían producirse throttles no deseados.</p></div>
+<div class="mini"><h3>RDS Proxy</h3><p>RDS Proxy administra y reutiliza conexiones a PostgreSQL/MySQL, reduciendo la presión de conexiones cuando Lambda escala. No elimina todos los problemas de capacidad y algunas características de sesión pueden fijar conexiones (session pinning). Tiene un costo adicional.</p></div>
+</div>
+<h3>Ejemplo práctico</h3><pre><code>PaymentsEventSource:
+  Type: AWS::Lambda::EventSourceMapping
+  Properties:
+    EventSourceArn: !GetAtt PaymentsQueue.Arn
+    FunctionName: !Ref PaymentsFunction
+    BatchSize: 10
+    ScalingConfig:
+      MaximumConcurrency: 20</code></pre>
+<div class="callout warn"><b>Trampa frecuente:</b> MaximumConcurrency limita invocaciones por origen, no mensajes por segundo. RDS Proxy no reemplaza un buen diseño de consultas.</div></section>
+<section class="section lesson" id="sesion-4" data-text="dynamodb: capacidad, particiones, índices razonar sobre claves calientes e índices sin memorizar todo el servicio. dynamodb">
+<div class="meta"><span class="pill">Sesión 4</span><span>Jueves · Semana 1</span><span>26 NOV</span><span class="pill">DynamoDB</span><span>18 min lectura</span></div>
+<h2>DynamoDB: capacidad, particiones, índices</h2><p class="subtitle">Objetivo: Razonar sobre claves calientes e índices sin memorizar todo el servicio.</p><div class="lesson-grid">
+<div class="mini"><h3>On-demand vs provisioned</h3><p><b>On-demand:</b> pagas por solicitudes y AWS ajusta capacidad automáticamente, pero no es infinita y puede haber throttling.<br><b>Provisioned:</b> defines unidades de lectura/escritura, con Auto Scaling opcional; puede ser más económico con carga predecible.</p></div>
+<div class="mini"><h3>Particiones calientes</h3><p>Una <code>partition key</code> con actividad excesiva puede concentrar tráfico. En un ERP multitenant, usar exclusivamente <code>tenantId</code> como clave puede provocar una clave muy caliente para un tenant grande. <b>Write sharding</b> distribuye escrituras con sufijos y complica las lecturas agregadas.</p></div>
+<div class="mini"><h3>Cálculos</h3><p>Para ítems de hasta 4 KB, una lectura fuertemente consistente consume 1 RCU y una eventual 0,5 RCU; para escrituras, hasta 1 KB consume 1 WCU. El consumo escala en bloques de 4 KB para lecturas y de 1 KB para escrituras. Las operaciones transaccionales consumen mayor capacidad.</p></div>
+<div class="mini"><h3>GSI vs LSI</h3><p><b>GSI:</b> puede tener otra partition key; se puede agregar después; solo lecturas eventualmente consistentes.<br><b>LSI:</b> conserva partition key y cambia sort key; debe definirse al crear tabla; admite lecturas fuertemente consistentes. Atención al límite de 10 GB por colección de ítems en tablas con LSI.</p></div>
+</div>
+<h3>Ejemplo práctico</h3><pre><code>// Escrituras distribuidas entre N buckets:
+const shard = Math.floor(Math.random() * 10);
+const pk = `TENANT#${tenantId}#${shard}`;
+// Para leer todo el tenant, consulta y combina shards.</code></pre>
+<div class="callout warn"><b>Trampa frecuente:</b> Agregar un índice no distribuye las escrituras de una partition key caliente de la tabla principal.</div></section>
+<section class="section lesson" id="sesion-5" data-text="dynamodb: streams, dax y transacciones distinguir caché, eventos, condiciones e atomicidad. dynamodb">
+<div class="meta"><span class="pill">Sesión 5</span><span>Viernes · Semana 1</span><span>27 NOV</span><span class="pill">DynamoDB</span><span>20 min lectura</span></div>
+<h2>DynamoDB: Streams, DAX y transacciones</h2><p class="subtitle">Objetivo: Distinguir caché, eventos, condiciones e atomicidad.</p><div class="lesson-grid">
+<div class="mini"><h3>DAX</h3><p>DynamoDB Accelerator es caché administrada en memoria orientada a lecturas repetitivas de muy baja latencia. No corrige hot partitions de escrituras. Lecturas fuertemente consistentes no se satisfacen desde la caché.</p></div>
+<div class="mini"><h3>Streams</h3><p>DynamoDB Streams captura cambios (INSERT, MODIFY, REMOVE) y puede activar Lambda. Opciones: <code>KEYS_ONLY</code>, <code>NEW_IMAGE</code>, <code>OLD_IMAGE</code>, <code>NEW_AND_OLD_IMAGES</code>. Retención de registros: 24 horas; un consumidor debe contemplar duplicados.</p></div>
+<div class="mini"><h3>Conditional writes</h3><p>Con <code>ConditionExpression</code> puedes exigir <code>attribute_not_exists(paymentId)</code> al crear un registro de pago. Una falla de condición devuelve <code>ConditionalCheckFailedException</code>. Importante: la condición debe coincidir con la clave primaria efectiva para garantizar unicidad.</p></div>
+<div class="mini"><h3>Transacciones e idempotencia</h3><p><code>TransactWriteItems</code> aplica varias acciones de forma atómica (todo o nada). <code>BatchWriteItem</code> no ofrece atomicidad conjunta. <code>ClientRequestToken</code> garantiza idempotencia por una ventana de 10 minutos; para eventos repetidos por días necesitas un registro persistente de deduplicación mediante condición atómica.</p></div>
+</div>
+<h3>Ejemplo práctico</h3><pre><code>await docClient.send(new PutCommand({
+  TableName: &quot;Payments&quot;,
+  Item: { paymentId, status: &quot;COMPLETED&quot; },
+  ConditionExpression: &quot;attribute_not_exists(paymentId)&quot;
+}));</code></pre>
+<div class="callout warn"><b>Trampa frecuente:</b> Guardar un paymentId antes del cobro no garantiza por sí solo idempotencia del cargo externo: diseña estados y claves de idempotencia en la pasarela.</div></section>
+<section class="section lesson" id="sesion-6" data-text="mini-simulacro de arquitectura serverless repasar despliegues, concurrencia, sqs, rds y dynamodb. repaso">
+<div class="meta"><span class="pill">Sesión 6</span><span>Sábado · Semana 1</span><span>28 NOV</span><span class="pill">Repaso</span><span>Práctica</span></div>
+<h2>Mini-simulacro de arquitectura serverless</h2><p class="subtitle">Objetivo: Repasar despliegues, concurrencia, SQS, RDS y DynamoDB.</p><div class="lesson-grid">
+<div class="mini"><h3>Método</h3><p>Responde sin consultar primero las notas; marca “no lo sé” cuando corresponda. Después revisa las explicaciones de cada alternativa y vuelve a leer solo la materia en que falles.</p></div>
+<div class="mini"><h3>Puntos de control</h3><p><b>Alias prod</b> desacopla API Gateway de versiones. <b>Canary</b> reduce exposición del cambio. <b>MaximumConcurrency</b> opera por cola. <b>RDS Proxy</b> reutiliza conexiones. <b>TransactWriteItems</b> entrega atomicidad.</p></div>
+</div>
+<div class="callout warn"><b>Trampa frecuente:</b> Este repaso fue programado, pero no consta una evaluación respondida; el banco de preguntas de abajo permite practicarlo sin conexión.</div></section>
+<section class="section lesson" id="sesion-7" data-text="repaso: despliegues, concurrencia e idempotencia consolidar diferencias en escenarios reales. repaso">
+<div class="meta"><span class="pill">Sesión 7</span><span>Domingo · Semana 1</span><span>29 NOV</span><span class="pill">Repaso</span><span>12 min lectura</span></div>
+<h2>Repaso: despliegues, concurrencia e idempotencia</h2><p class="subtitle">Objetivo: Consolidar diferencias en escenarios reales.</p><div class="lesson-grid">
+<div class="mini"><h3>Despliegue vs capacidad</h3><p>Canary/Linear controlan el porcentaje de tráfico por versión. Reserved Concurrency controla la concurrencia máxima de la función. Son ejes distintos.</p></div>
+<div class="mini"><h3>Límite de reintentos idempotentes</h3><p>Con <code>ClientRequestToken</code> una transacción DynamoDB solo es idempotente durante 10 minutos; para reintentos de 48 horas incorpora una clave persistente de idempotencia en la misma transacción que los movimientos financieros.</p></div>
+<div class="mini"><h3>Evita soluciones incompletas</h3><p>SQS FIFO tiene deduplicación limitada, pero no reemplaza la idempotencia de negocio. BatchWriteItem no constituye transacción multiítem. DLQ no evita automáticamente los cargos duplicados.</p></div>
+</div>
+<div class="callout warn"><b>Trampa frecuente:</b> El mensaje de repaso del domingo no acredita participación ni resultados del mini-simulacro.</div></section>
+<section class="section lesson" id="sesion-8" data-text="iam, trust policies y sts assumerole resolver accessdenied entre cuentas con mínimo privilegio. seguridad">
+<div class="meta"><span class="pill">Sesión 8</span><span>Lunes · Semana 2</span><span>30 NOV</span><span class="pill">Seguridad</span><span>18 min lectura</span></div>
+<h2>IAM, Trust Policies y STS AssumeRole</h2><p class="subtitle">Objetivo: Resolver AccessDenied entre cuentas con mínimo privilegio.</p><div class="lesson-grid">
+<div class="mini"><h3>Familias de políticas</h3><p><b>Identity policy:</b> acciones permitidas a identidad/rol.<br><b>Resource policy:</b> quién puede acceder al recurso.<br><b>Trust policy:</b> quién puede asumir un rol.<br><b>Permissions boundary / SCP:</b> establecen límites; no conceden acceso por sí mismas. Deny explícito tiene precedencia.</p></div>
+<div class="mini"><h3>AssumeRole entre cuentas</h3><p>Lambda en cuenta A necesita <code>sts:AssumeRole</code> sobre el rol de cuenta B. El rol B debe confiar mediante <b>Trust Policy</b> en el principal A y tener permisos para <code>s3:GetObject</code>. STS entrega credenciales temporales para usar S3 como rol B.</p></div>
+<div class="mini"><h3>AssumeRole vs PassRole</h3><p><code>sts:AssumeRole</code>: una identidad asume un rol y obtiene credenciales temporales.<br><code>iam:PassRole</code>: permite que una identidad configure un servicio AWS para que <i>ese servicio</i> utilice determinado rol, p. ej. al crear una Lambda con un execution role.</p></div>
+</div>
+<h3>Ejemplo práctico</h3><pre><code>import { S3Client } from &quot;@aws-sdk/client-s3&quot;;
+import { fromTemporaryCredentials } from &quot;@aws-sdk/credential-providers&quot;;
+
+const s3 = new S3Client({
+  region: &quot;us-east-1&quot;,
+  credentials: fromTemporaryCredentials({
+    params: {
+      RoleArn: &quot;arn:aws:iam::222222222222:role/DocumentsRole&quot;,
+      RoleSessionName: &quot;payments-service&quot;
+    }
+  })
+});</code></pre>
+<div class="callout warn"><b>Trampa frecuente:</b> No es necesario crear usuarios IAM con access keys permanentes para acceso cross-account desde Lambda.</div></section>
+<section class="section lesson" id="sesion-9" data-text="kms: cifrado de sobre y key policies entender por qué s3 puede dar accessdenied aunque tengas getobject. seguridad">
+<div class="meta"><span class="pill">Sesión 9</span><span>Martes · Semana 2</span><span>01 DIC</span><span class="pill">Seguridad</span><span>18 min lectura</span></div>
+<h2>KMS: cifrado de sobre y Key Policies</h2><p class="subtitle">Objetivo: Entender por qué S3 puede dar AccessDenied aunque tengas GetObject.</p><div class="lesson-grid">
+<div class="mini"><h3>Tres tipos de claves</h3><p><b>AWS owned:</b> gestionada por AWS fuera de tu cuenta. <b>AWS managed:</b> AWS administra la clave en tu cuenta (p. ej. aws/s3). <b>Customer managed:</b> tú configuras políticas, controles y ciclo de vida.</p></div>
+<div class="mini"><h3>Envelope Encryption</h3><p>Para archivos grandes, solicita <code>GenerateDataKey</code>, cifra el archivo localmente con la clave de datos y almacena el ciphertext junto con la data key cifrada. Para descifrar, KMS <code>Decrypt</code> recupera la data key (si está autorizado). No guardes la data key en texto plano.</p></div>
+<div class="mini"><h3>S3 + SSE-KMS</h3><p>Leer un objeto SSE-KMS requiere permisos S3 y uso válido de la clave KMS (<code>kms:Decrypt</code>). Una IAM policy no siempre basta: la Key Policy debe permitir al principal o habilitar la concesión por IAM, o existir mecanismo de autorización aplicable.</p></div>
+<div class="mini"><h3>Operaciones KMS</h3><p><code>GenerateDataKey</code>: genera clave de datos para cifrado local; <code>Decrypt</code>: descifra un ciphertext de KMS; <code>Encrypt</code>: cifra datos pequeños; <code>ReEncrypt</code>: recifra entre claves KMS sin exponer plaintext a la aplicación.</p></div>
+</div>
+<h3>Ejemplo práctico</h3><pre><code>import { KMSClient, GenerateDataKeyCommand }
+  from &quot;@aws-sdk/client-kms&quot;;
+
+const result = await new KMSClient({}).send(
+  new GenerateDataKeyCommand({
+    KeyId: process.env.KMS_KEY_ARN,
+    KeySpec: &quot;AES_256&quot;
+  })
+);
+// Usa Plaintext temporalmente para cifrar;
+// guarda CiphertextBlob, nunca Plaintext.</code></pre>
+<div class="callout warn"><b>Trampa frecuente:</b> Rotar una KMS Key no cambia automáticamente la contraseña que tienes almacenada como secreto.</div></section>
+<section class="section lesson" id="sesion-10" data-text="secrets manager vs parameter store + caché rotar credenciales de postgresql sin redesplegar lambda. seguridad">
+<div class="meta"><span class="pill">Sesión 10</span><span>Miércoles · Semana 2</span><span>02 DIC</span><span class="pill">Seguridad</span><span>18 min lectura</span></div>
+<h2>Secrets Manager vs Parameter Store + caché</h2><p class="subtitle">Objetivo: Rotar credenciales de PostgreSQL sin redesplegar Lambda.</p><div class="lesson-grid">
+<div class="mini"><h3>Servicio correcto</h3><p><b>Secrets Manager:</b> credenciales sensibles, versionado y rotación integrada (con soporte administrado o funciones de rotación según recurso).<br><b>Parameter Store:</b> parámetros de configuración y secretos con <code>SecureString</code>; no ofrece la misma rotación integrada de credenciales.<br><b>KMS:</b> administra claves criptográficas, no el ciclo de contraseñas.</p></div>
+<div class="mini"><h3>Versiones de Secrets Manager</h3><p><code>AWSCURRENT</code>: versión actual; <code>AWSPENDING</code>: nueva versión en rotación; <code>AWSPREVIOUS</code>: versión anterior. En rotación con Lambda suelen aparecer createSecret, setSecret, testSecret, finishSecret.</p></div>
+<div class="mini"><h3>Caché de secretos</h3><p><b>AWS Parameters and Secrets Lambda Extension</b> ofrece cache local por entorno, TTL configurable y menor cantidad de llamadas a APIs. Cada entorno Lambda puede tener su propia caché. TTL largo implica que credenciales rotadas se mantengan obsoletas hasta expirar; contempla reintentos/renovación de conexiones.</p></div>
+<div class="mini"><h3>Permisos</h3><p>Secrets Manager: <code>secretsmanager:GetSecretValue</code> y, cuando corresponda, <code>kms:Decrypt</code>. Parameter Store SecureString: <code>ssm:GetParameter</code> y permiso adecuado de descifrado.</p></div>
+</div>
+<h3>Ejemplo práctico</h3><pre><code>import { SecretsManagerClient, GetSecretValueCommand }
+  from &quot;@aws-sdk/client-secrets-manager&quot;;
+
+const client = new SecretsManagerClient({});
+const result = await client.send(new GetSecretValueCommand({
+  SecretId: process.env.DB_SECRET_ARN
+}));
+const credentials = JSON.parse(result.SecretString!);
+// Para reducir llamadas, utiliza una extensión o una caché
+// con TTL y control de rotación.</code></pre>
+<div class="callout warn"><b>Trampa frecuente:</b> Cifrar variables de entorno con KMS no equivale a rotar las contraseñas. TTL de caché muy largo puede romper conexiones luego de una rotación.</div></section>
+
+<section class="section lesson" id="sesion-11" data-text="cognito user pools identity pools jwt authorizers api gateway identidad credenciales temporales">
+<div class="meta"><span class="pill">Sesión 11</span><span>Jueves · Semana 2</span><span>03 DIC</span><span class="pill">Seguridad</span><span>15 min lectura</span></div>
+<h2>Cognito: User Pools, Identity Pools y JWT</h2>
+<p class="subtitle">Objetivo: elegir la autenticación y autorización correctas para una API y acceso directo a AWS.</p>
+<div class="lesson-grid">
+<div class="mini"><h3>User Pools</h3><p>Autentica usuarios, permite MFA, y emite <b>ID token</b> (identidad), <b>access token</b> (scopes/autorización) y <b>refresh token</b> (renovación). El refresh token no se envía a una API para acceder a recursos protegidos.</p></div>
+<div class="mini"><h3>Identity Pools</h3><p>Intercambia una identidad autenticada por <b>credenciales AWS temporales</b> asociadas a roles IAM. Ideal cuando una app debe acceder directamente a S3 sin pasar el archivo por Lambda. No necesitas un Identity Pool para una API normal con JWT.</p></div>
+<div class="mini"><h3>API Gateway</h3><p>HTTP API: JWT Authorizer con Cognito u otro OIDC. REST API: Cognito User Pool Authorizer. Lambda Authorizer para lógica personalizada; IAM para solicitudes firmadas con SigV4.</p></div>
+<div class="mini"><h3>Multitenancy</h3><p>Validar JWT no equivale a autorizar recursos. Comprueba que el usuario pertenece al tenant correcto desde datos confiables y restringe acceso a claves/archivos, incluso con identidad válida.</p></div>
+</div>
+<h3>Ejemplo práctico</h3><pre><code>// En HTTP API con JWT Authorizer (AWS Lambda):
+const claims = event.requestContext.authorizer.jwt.claims;
+const userId = claims.sub;
+// Verifica la pertenencia a tenant antes de consultar datos.
+const tenantId = await resolveAuthorizedTenant(userId);
+</code></pre>
+<div class="callout warn"><b>Trampa:</b> Un access token de Cognito no es una credencial firmada para acceder directamente a S3. Para acceso AWS directo, normalmente se requieren credenciales temporales (por ejemplo, Identity Pools).</div>
+</section>
+<section class="section lesson" id="sesion-12" data-text="seguridad api gateway lambda resource policies presigned url s3 privado aws waf">
+<div class="meta"><span class="pill">Sesión 12</span><span>Viernes · Semana 2</span><span>04 DIC</span><span class="pill">Seguridad</span><span>18 min lectura</span></div>
+<h2>API Gateway, Lambda Resource Policies y URLs prefirmadas</h2>
+<p class="subtitle">Objetivo: separar autenticación, autorización de invocación y autorización del backend.</p>
+<div class="lesson-grid">
+<div class="mini"><h3>Capas de permisos</h3><p><b>API Gateway Authorizer:</b> quién llama a la API. <b>Lambda Resource Policy:</b> quién puede invocar la función (<code>lambda:InvokeFunction</code>). <b>Execution Role:</b> qué puede hacer Lambda con S3 y DynamoDB. <b>API Gateway Resource Policy:</b> restringe clientes de REST API.</p></div>
+<div class="mini"><h3>Restringir origen</h3><p>Al autorizar a API Gateway a invocar Lambda, combina principal <code>apigateway.amazonaws.com</code> y condición <code>SourceArn</code> para evitar permisos amplios.</p></div>
+<div class="mini"><h3>Presigned URLs</h3><p>Permiten descargar o subir objetos privados directamente desde S3 por tiempo limitado. Valida pertenencia de usuario al documento antes de firmar. Cualquiera con la URL puede usarla mientras esté vigente y tenga validez de firma y permisos.</p></div>
+<div class="mini"><h3>Otras protecciones</h3><p><b>AWS WAF:</b> filtra ataques HTTP; <b>Shield:</b> mitigación DDoS; <b>Throttling:</b> limita tasa de peticiones. Las API Keys + Usage Plans ayudan a administrar consumidores/cuotas, pero no reemplazan la autenticación.</p></div>
+</div>
+<h3>Ejemplo TypeScript</h3>
+<pre><code>import { S3Client, GetObjectCommand } from "@aws-sdk/client-s3";
+import { getSignedUrl } from "@aws-sdk/s3-request-presigner";
+const s3 = new S3Client({});
+// Autorizar primero que userId pertenece a tenantId y que es dueño de invoiceId.
+const url = await getSignedUrl(s3, new GetObjectCommand({
+  Bucket: process.env.BUCKET_NAME,
+  Key: `${tenantId}/invoices/${invoiceId}.pdf`
+}), { expiresIn: 300 }); // 5 minutos solicitados
+</code></pre>
+<div class="callout warn"><b>Trampa:</b> La vigencia efectiva de una URL prefirmada también depende de las credenciales con que fue firmada. No uses bucket público, ni pases archivos grandes por API Gateway sin necesidad.</div>
+</section>
+<section class="section" id="quiz"><h2>Simulacro autocorregible · 15 preguntas</h2><p class="subtitle">Preguntas originales basadas en los escenarios estudiados. No tienes que conectarte a ningún servicio.</p><div class="statrow"><div class="stat"><strong id="correct">0</strong><span>Correctas en este archivo</span></div><div class="stat"><strong id="wrong">0</strong><span>Incorrectas en este archivo</span></div><div class="stat"><strong id="remaining">15</strong><span>Pendientes de responder</span></div></div><div class="toolbar"><button class="btn secondary" onclick="document.getElementById('quiz').scrollIntoView()">Ir al simulacro</button><button class="btn secondary" onclick="window.print()">Imprimir / Guardar PDF</button><button class="btn secondary danger" onclick="resetQuiz()">Borrar respuestas del navegador</button></div>
+<article class="q-card" id="q1"><h3>1. Idempotencia Lambda + SQS</h3><p>SQS Standard reentrega un evento de cobro. ¿Qué estrategia de negocio evita procesarlo dos veces?</p><div class="q-options">
+<label><input type="radio" name="q1" value="A"><span>Aumentar visibility timeout</span></label>
+<label><input type="radio" name="q1" value="B"><span>Escritura condicional por paymentId y estados de idempotencia</span></label>
+<label><input type="radio" name="q1" value="C"><span>Aumentar memoria Lambda</span></label>
+<label><input type="radio" name="q1" value="D"><span>Configurar solo una DLQ</span></label>
+</div><div class="q-actions"><button class="btn" onclick="grade(1)">Corregir</button><span class="small" id="s1">Sin respuesta registrada</span></div><div class="result" id="r1" aria-live="polite"></div></article>
+<article class="q-card" id="q2"><h3>2. Errores parciales en lotes SQS</h3><p>Lambda recibe 10 mensajes de SQS Standard, 9 correctos y uno fallido. ¿Cómo reintentar solo el fallido?</p><div class="q-options">
+<label><input type="radio" name="q2" value="A"><span>Solo configurar DLQ</span></label>
+<label><input type="radio" name="q2" value="B"><span>ReportBatchItemFailures y devolver batchItemFailures</span></label>
+<label><input type="radio" name="q2" value="C"><span>Cambiar a FIFO</span></label>
+<label><input type="radio" name="q2" value="D"><span>Subir visibility timeout</span></label>
+</div><div class="q-actions"><button class="btn" onclick="grade(2)">Corregir</button><span class="small" id="s2">Sin respuesta registrada</span></div><div class="result" id="r2" aria-live="polite"></div></article>
+<article class="q-card" id="q3"><h3>3. Secrets Manager + KMS</h3><p>La Lambda tiene GetSecretValue pero recibe AccessDenied kms:Decrypt con una customer managed key. ¿Qué corregir?</p><div class="q-options">
+<label><input type="radio" name="q3" value="A"><span>ListSecrets</span></label>
+<label><input type="radio" name="q3" value="B"><span>Autorizar kms:Decrypt por IAM y Key Policy aplicable</span></label>
+<label><input type="radio" name="q3" value="C"><span>Solo kms:Encrypt</span></label>
+<label><input type="radio" name="q3" value="D"><span>Aumentar timeout</span></label>
+</div><div class="q-actions"><button class="btn" onclick="grade(3)">Corregir</button><span class="small" id="s3">Sin respuesta registrada</span></div><div class="result" id="r3" aria-live="polite"></div></article>
+<article class="q-card" id="q4"><h3>4. CodeDeploy Canary</h3><p>Desplegar 10 % de tráfico durante 10 minutos y luego 100 %, con reversión si hay alarmas. ¿Qué usar?</p><div class="q-options">
+<label><input type="radio" name="q4" value="A"><span>ReservedConcurrency</span></label>
+<label><input type="radio" name="q4" value="B"><span>SAM AutoPublishAlias + Canary10Percent10Minutes + alarmas CloudWatch</span></label>
+<label><input type="radio" name="q4" value="C"><span>Linear10PercentEvery1Minute sin alarmas</span></label>
+<label><input type="radio" name="q4" value="D"><span>Reconfigurar manualmente API Gateway</span></label>
+</div><div class="q-actions"><button class="btn" onclick="grade(4)">Corregir</button><span class="small" id="s4">Sin respuesta registrada</span></div><div class="result" id="r4" aria-live="polite"></div></article>
+<article class="q-card" id="q5"><h3>5. Concurrencia Lambda</h3><p>Una Lambda satura PostgreSQL por exceso de ejecuciones simultáneas. Debes fijar un máximo de 50 sin costo extra por la configuración. ¿Qué eliges?</p><div class="q-options">
+<label><input type="radio" name="q5" value="A"><span>Provisioned Concurrency = 50</span></label>
+<label><input type="radio" name="q5" value="B"><span>Timeout 50 segundos</span></label>
+<label><input type="radio" name="q5" value="C"><span>Reserved Concurrency = 50</span></label>
+<label><input type="radio" name="q5" value="D"><span>Más memoria</span></label>
+</div><div class="q-actions"><button class="btn" onclick="grade(5)">Corregir</button><span class="small" id="s5">Sin respuesta registrada</span></div><div class="result" id="r5" aria-live="polite"></div></article>
+<article class="q-card" id="q6"><h3>6. Máximo por SQS + RDS Proxy</h3><p>Dos colas alimentan una Lambda y cada una debe tener su límite; además reutilizar conexiones RDS. ¿Qué usar?</p><div class="q-options">
+<label><input type="radio" name="q6" value="A"><span>Provisioned y BatchSize</span></label>
+<label><input type="radio" name="q6" value="B"><span>Reserved y visibility timeout</span></label>
+<label><input type="radio" name="q6" value="C"><span>SQS FIFO y más memoria</span></label>
+<label><input type="radio" name="q6" value="D"><span>MaximumConcurrency por mapping y RDS Proxy</span></label>
+</div><div class="q-actions"><button class="btn" onclick="grade(6)">Corregir</button><span class="small" id="s6">Sin respuesta registrada</span></div><div class="result" id="r6" aria-live="polite"></div></article>
+<article class="q-card" id="q7"><h3>7. Write sharding</h3><p>Un tenant causa throttling de escrituras en DynamoDB On-Demand por clave muy caliente. ¿Qué cambio distribuye escrituras?</p><div class="q-options">
+<label><input type="radio" name="q7" value="A"><span>Subir WCU Provisioned únicamente</span></label>
+<label><input type="radio" name="q7" value="B"><span>Agregar LSI</span></label>
+<label><input type="radio" name="q7" value="C"><span>Write sharding con sufijo distribuido en PK</span></label>
+<label><input type="radio" name="q7" value="D"><span>DAX</span></label>
+</div><div class="q-actions"><button class="btn" onclick="grade(7)">Corregir</button><span class="small" id="s7">Sin respuesta registrada</span></div><div class="result" id="r7" aria-live="polite"></div></article>
+<article class="q-card" id="q8"><h3>8. Transacciones</h3><p>Pago, débito de saldo y asiento contable deben ser atómicos; retry cinco minutos después no debe duplicar. ¿Qué usar?</p><div class="q-options">
+<label><input type="radio" name="q8" value="A"><span>BatchWriteItem</span></label>
+<label><input type="radio" name="q8" value="B"><span>Promise.all de PutItem</span></label>
+<label><input type="radio" name="q8" value="C"><span>Streams para coordinar operaciones</span></label>
+<label><input type="radio" name="q8" value="D"><span>TransactWriteItems con ClientRequestToken estable</span></label>
+</div><div class="q-actions"><button class="btn" onclick="grade(8)">Corregir</button><span class="small" id="s8">Sin respuesta registrada</span></div><div class="result" id="r8" aria-live="polite"></div></article>
+<article class="q-card" id="q9"><h3>9. Alias prod</h3><p>Se debe cambiar el código de Lambda sin afectar clientes y promocionar versión validada sin cambiar API Gateway. ¿Qué configuración?</p><div class="q-options">
+<label><input type="radio" name="q9" value="A"><span>Provisioned Concurrency</span></label>
+<label><input type="radio" name="q9" value="B"><span>API Gateway invoca alias prod que apunta a versión publicada</span></label>
+<label><input type="radio" name="q9" value="C"><span>API Gateway a $LATEST</span></label>
+<label><input type="radio" name="q9" value="D"><span>Variable VERSION</span></label>
+</div><div class="q-actions"><button class="btn" onclick="grade(9)">Corregir</button><span class="small" id="s9">Sin respuesta registrada</span></div><div class="result" id="r9" aria-live="polite"></div></article>
+<article class="q-card" id="q10"><h3>10. Idempotencia 48 horas</h3><p>SQS puede reprocesar un pago después de 48 h; tres escrituras DynamoDB deben ser atómicas. ¿Qué opción es sólida?</p><div class="q-options">
+<label><input type="radio" name="q10" value="A"><span>Solo ClientRequestToken</span></label>
+<label><input type="radio" name="q10" value="B"><span>Solo FIFO</span></label>
+<label><input type="radio" name="q10" value="C"><span>TransactWriteItems con registro persistente idempotente condicionado</span></label>
+<label><input type="radio" name="q10" value="D"><span>BatchWriteItem</span></label>
+</div><div class="q-actions"><button class="btn" onclick="grade(10)">Corregir</button><span class="small" id="s10">Sin respuesta registrada</span></div><div class="result" id="r10" aria-live="polite"></div></article>
+<article class="q-card" id="q11"><h3>11. Cross account STS</h3><p>Lambda cuenta A puede sts:AssumeRole sobre rol B, rol B tiene s3:GetObject, pero AssumeRole falla. No hay otros bloqueos. ¿Qué falta?</p><div class="q-options">
+<label><input type="radio" name="q11" value="A"><span>S3 GetObject en Lambda A</span></label>
+<label><input type="radio" name="q11" value="B"><span>Trust Policy del rol B que confíe en rol A</span></label>
+<label><input type="radio" name="q11" value="C"><span>iam:PassRole</span></label>
+<label><input type="radio" name="q11" value="D"><span>Usuario IAM permanente</span></label>
+</div><div class="q-actions"><button class="btn" onclick="grade(11)">Corregir</button><span class="small" id="s11">Sin respuesta registrada</span></div><div class="result" id="r11" aria-live="polite"></div></article>
+<article class="q-card" id="q12"><h3>12. SSE-KMS</h3><p>Lambda tiene s3:GetObject y kms:Decrypt, pero la Key Policy autoriza solo al administrador y no delega a IAM. ¿Qué corriges?</p><div class="q-options">
+<label><input type="radio" name="q12" value="A"><span>kms:* en Lambda</span></label>
+<label><input type="radio" name="q12" value="B"><span>Cambiar a SSE-S3</span></label>
+<label><input type="radio" name="q12" value="C"><span>Autorizar kms:Decrypt para Lambda en Key Policy</span></label>
+<label><input type="radio" name="q12" value="D"><span>Solo GenerateDataKey</span></label>
+</div><div class="q-actions"><button class="btn" onclick="grade(12)">Corregir</button><span class="small" id="s12">Sin respuesta registrada</span></div><div class="result" id="r12" aria-live="polite"></div></article>
+<article class="q-card" id="q13"><h3>13. Rotación PostgreSQL</h3><p>Se requieren credenciales rotadas cada 30 días, sin redesplegar, reduciendo llamadas al almacén de secretos. ¿Mejor opción?</p><div class="q-options">
+<label><input type="radio" name="q13" value="A"><span>Rotar la KMS Key de variables de entorno</span></label>
+<label><input type="radio" name="q13" value="B"><span>SecureString consultado en cada invocación</span></label>
+<label><input type="radio" name="q13" value="C"><span>Secrets Manager + rotación + Lambda Extension con TTL adecuado</span></label>
+<label><input type="radio" name="q13" value="D"><span>S3 con URL prefirmada</span></label>
+</div><div class="q-actions"><button class="btn" onclick="grade(13)">Corregir</button><span class="small" id="s13">Sin respuesta registrada</span></div><div class="result" id="r13" aria-live="polite"></div></article>
+
+<article class="q-card" id="q14"><h3>14. Cognito y acceso directo a S3</h3><p>Usuarios autenticados con User Pools deben subir documentos directamente a S3, con credenciales AWS temporales limitadas por IAM. ¿Qué configuración corresponde?</p><div class="q-options">
+<label><input type="radio" name="q14" value="A"><span>Enviar Access Token de Cognito directamente a S3 como credencial AWS</span></label>
+<label><input type="radio" name="q14" value="B"><span>Guardar claves IAM permanentes en el navegador</span></label>
+<label><input type="radio" name="q14" value="C"><span>Utilizar únicamente Lambda Authorizer para el bucket</span></label>
+<label><input type="radio" name="q14" value="D"><span>Usar Identity Pool con rol IAM restringido al prefijo del usuario</span></label>
+</div><div class="q-actions"><button class="btn" onclick="grade(14)">Corregir</button><span class="small" id="s14">Sin respuesta registrada</span></div><div class="result" id="r14" aria-live="polite"></div></article>
+<article class="q-card" id="q15"><h3>15. Factura privada de 50 MB</h3><p>Tu API valida Cognito y pertenece a un tenant. Se requiere descargar un PDF privado de 50 MB sin transferirlo por Lambda. ¿Qué eliges?</p><div class="q-options">
+<label><input type="radio" name="q15" value="A"><span>Hacer público el bucket con UUID difíciles de adivinar</span></label>
+<label><input type="radio" name="q15" value="B"><span>Enviar la factura como Base64 desde Lambda</span></label>
+<label><input type="radio" name="q15" value="C"><span>Autorizar al usuario en Lambda y devolver URL S3 prefirmada por 300 s</span></label>
+<label><input type="radio" name="q15" value="D"><span>Enviar el Execution Role de Lambda al frontend</span></label>
+</div><div class="q-actions"><button class="btn" onclick="grade(15)">Corregir</button><span class="small" id="s15">Sin respuesta registrada</span></div><div class="result" id="r15" aria-live="polite"></div></article>
+</section>
+<section class="section" id="fuentes"><h2>Fuentes oficiales AWS</h2><p class="subtitle">Para consultar cuando tengas internet. La guía sigue funcionando sin estas páginas.</p><ul>
+<li><a href="https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-identity.html" target="_blank" rel="noopener noreferrer">Cognito Identity Pools</a></li>
+<li><a href="https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-jwt-authorizer.html" target="_blank" rel="noopener noreferrer">API Gateway JWT Authorizers</a></li>
+<li><a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html" target="_blank" rel="noopener noreferrer">URLs prefirmadas S3</a></li>
+<li><a href="https://docs.aws.amazon.com/aws-certification/latest/developer-associate-03/" target="_blank" rel="noopener noreferrer">Guía del examen DVA-C03</a></li>
+<li><a href="https://docs.aws.amazon.com/lambda/latest/dg/configuration-concurrency.html" target="_blank" rel="noopener noreferrer">Lambda: Reserved concurrency</a></li>
+<li><a href="https://docs.aws.amazon.com/lambda/latest/dg/services-sqs-scaling.html" target="_blank" rel="noopener noreferrer">Lambda: SQS scaling</a></li>
+<li><a href="https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/transaction-apis.html" target="_blank" rel="noopener noreferrer">DynamoDB: transacciones e idempotencia</a></li>
+<li><a href="https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/SecondaryIndexes.html" target="_blank" rel="noopener noreferrer">DynamoDB: índices secundarios</a></li>
+<li><a href="https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/bp-partition-key-design.html" target="_blank" rel="noopener noreferrer">DynamoDB: particiones</a></li>
+<li><a href="https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/automating-updates-to-serverless-apps.html" target="_blank" rel="noopener noreferrer">AWS SAM: despliegues Lambda</a></li>
+<li><a href="https://docs.aws.amazon.com/kms/latest/developerguide/key-policies.html" target="_blank" rel="noopener noreferrer">KMS Key Policies</a></li>
+<li><a href="https://docs.aws.amazon.com/STS/latest/APIReference/API_AssumeRole.html" target="_blank" rel="noopener noreferrer">STS AssumeRole</a></li>
+<li><a href="https://docs.aws.amazon.com/secretsmanager/latest/userguide/rotating-secrets.html" target="_blank" rel="noopener noreferrer">Secrets Manager: rotación</a></li>
+<li><a href="https://docs.aws.amazon.com/systems-manager/latest/userguide/ps-integration-lambda-extensions.html" target="_blank" rel="noopener noreferrer">AWS Parameters and Secrets Lambda Extension</a></li>
+</ul><p class="small">Contenido educativo resumido y revisado el 4 de diciembre de 2026. AWS puede actualizar especificaciones y límites; en caso de duda verifica la documentación de AWS. El simulacro es material de práctica original.</p></section><footer class="footer">Guía personal de preparación AWS DVA-C03 · archivo HTML independiente · no requiere instalación, login ni internet.</footer>
+</main></div>
+<script>
+const questions = [{"a": "B", "explanation": "SQS Standard entrega al menos una vez. La idempotencia persiste el identificador y evita doble procesamiento; en pagos externos usa también idempotency key de pasarela."}, {"a": "B", "explanation": "Habilita ReportBatchItemFailures en Event Source Mapping y devuelve los IDs fallidos. De lo contrario, el lote completo puede reintentarse."}, {"a": "B", "explanation": "Para descifrar un secreto con CMK, la autorización KMS es adicional. La Key Policy puede autorizar directamente o habilitar permisos IAM."}, {"a": "B", "explanation": "Canary10Percent10Minutes realiza el cambio deseado. Las alarmas configuradas habilitan detención/rollback ante métricas anómalas."}, {"a": "C", "explanation": "Reserved Concurrency determina el máximo simultáneo de esa función. Provisioned reduce cold starts y genera costo."}, {"a": "D", "explanation": "ScalingConfig.MaximumConcurrency por cola y RDS Proxy para el pool de conexiones."}, {"a": "C", "explanation": "El sharding dispersa escrituras de una clave lógica. DAX acelera lecturas y LSI no soluciona la clave caliente."}, {"a": "D", "explanation": "TransactWriteItems ofrece atomicidad y ClientRequestToken idempotencia por 10 minutos. Si los retries pueden ocurrir más tarde, agrega deduplicación persistente."}, {"a": "B", "explanation": "El alias desacopla el endpoint estable de la versión publicada. $LATEST es mutable."}, {"a": "C", "explanation": "El token solo dura 10 minutos. Guarda una clave de idempotencia dentro de la transacción y evita repetir efectos."}, {"a": "B", "explanation": "El trust del rol destino debe permitir el principal origen; el permiso de identidad por sí solo no es suficiente."}, {"a": "C", "explanation": "La Key Policy debe permitir el uso de la clave; para leer SSE-KMS es kms:Decrypt y acceso al objeto S3."}, {"a": "C", "explanation": "Secrets Manager gestiona rotación de secretos y la extensión reduce llamadas mediante caché. KMS key rotation no rota contraseñas."}, {"a": "D", "explanation": "Cognito Identity Pools entrega credenciales AWS temporales con roles IAM, adecuados para acceso directo del frontend a S3."}, {"a": "C", "explanation": "Autoriza al usuario y al tenant en backend; genera URL S3 prefirmada de corta vigencia. El bucket sigue privado y el PDF no pasa por Lambda."}];
+let scores = {};
+try { scores = JSON.parse(localStorage.getItem('awsDvaC03Score') || '{}') || {}; } catch (e) { scores = {}; }
+function updateSummary(){
+  let right=0,wrong=0;
+  Object.keys(scores).forEach(k=>{if(scores[k].correct)right++;else wrong++;});
+  document.getElementById('correct').textContent=right;
+  document.getElementById('wrong').textContent=wrong;
+  document.getElementById('remaining').textContent=questions.length-right-wrong;
+}
+function renderResult(n){
+ const s=scores[n]; if(!s)return;
+ const q=questions[n-1], el=document.getElementById('r'+n);
+ el.className='result '+(s.correct?'ok':'bad');
+ el.textContent=(s.correct?'✓ Correcto. ':'✗ Incorrecto. ')+ 'Respuesta correcta: '+q.a+'. '+q.explanation;
+ document.getElementById('s'+n).textContent=s.correct?'Respuesta correcta':'Respuesta incorrecta';
+ const opts=document.querySelectorAll('input[name="q'+n+'"]');
+ for(const input of opts){input.checked=input.value===s.selected; input.disabled=true;}
+ document.querySelector('#q'+n+' button').disabled=true;
+}
+function grade(n){
+ const chosen=document.querySelector('input[name="q'+n+'"]:checked');
+ if(!chosen){alert('Selecciona una alternativa primero.');return;}
+ if(scores[n])return;
+ scores[n]={selected:chosen.value,correct:chosen.value===questions[n-1].a};
+ try{localStorage.setItem('awsDvaC03Score',JSON.stringify(scores));}catch(e){}
+ renderResult(n);updateSummary();
+}
+function resetQuiz(){
+ if(!confirm('¿Borrar todas las respuestas de este archivo en este navegador?'))return;
+ scores={};
+ try{localStorage.removeItem('awsDvaC03Score');}catch(e){}
+ for(let n=1;n<=questions.length;n++){
+  const el=document.getElementById('r'+n); el.className='result';el.textContent='';
+  document.getElementById('s'+n).textContent='Sin respuesta registrada';
+  document.querySelector('#q'+n+' button').disabled=false;
+  document.querySelectorAll('input[name="q'+n+'"]').forEach(x=>{x.checked=false;x.disabled=false;});
+ }
+ updateSummary();
+}
+for(const k of Object.keys(scores)){ if(Number(k)>=1 && Number(k)<=questions.length) renderResult(Number(k)); }
+updateSummary();
+</script></body></html>
